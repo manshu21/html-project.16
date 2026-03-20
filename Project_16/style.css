@@ -1,0 +1,108 @@
+/* Universal margin and padding  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins" sans-serif;
+}
+
+/* styling the navbar */
+
+.navbar {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  padding: 15px 50px;
+  background-color: white;
+  border: 0.5px solid grey;
+}
+
+#para1 {
+  color: black;
+  font-size: 19px;
+  font-weight: bolder;
+  cursor: pointer;
+  background-color: white;
+}
+
+#btn {
+  color: blue;
+  background-color: #e6f0ff;
+  padding: 15px 45px;
+  border: none;
+  border-radius: 5rem;
+  cursor: pointer;
+  margin-left: 70rem;
+}
+/* ----------------------------------------------- */
+
+/* hovering effect on btn1 */
+#btn:hover {
+  background-color: #e3f2fd;
+}
+
+/* styling the search-bar */
+.search-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 1%;
+  position: fixed;
+  margin: 100px 50px;
+  padding: 15px;
+  border-radius: 4px;
+  border: 0.9px solid grey;
+  width: 90rem;
+  background-color: white;
+}
+
+#input {
+  background-color: #f7f8fa;
+  padding: 12px 20px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+#place {
+  color: white;
+}
+
+#btn2 {
+  background-color: blueviolet;
+  color: white;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* ----------------------------------------------- */
+
+/* hovering effect on btn2 */
+
+#btn2:hover {
+  background-color: #bfa2f5;
+}
+
+/* styling the fotter section */
+.content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+  padding: 0 40px;
+  margin-top: 250px;
+}
+
+p {
+  padding: 15px 30px;
+  background-color: #f7f8fa;
+  border-radius: 5px;
+}
+span {
+  color: black;
+}
+
+/* -------------------------------------------------- */
